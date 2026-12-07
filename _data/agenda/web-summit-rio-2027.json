@@ -1,0 +1,47 @@
+{
+  "edition": "2027",
+  "status": "Confirmado",
+  "mode": "Presencial",
+  "verified": "2026-12-07",
+  "admission": "Paga",
+  "registration": "Aberta",
+  "tickets": [
+    {
+      "name": "General attendee",
+      "price": 595,
+      "currency": "BRL"
+    },
+    {
+      "name": "Executive",
+      "price": 7495,
+      "currency": "BRL"
+    },
+    {
+      "name": "Chairperson",
+      "price": 150000,
+      "currency": "BRL"
+    }
+  ],
+  "calls": [],
+  "id": "web-summit-rio-2027",
+  "name": "Web Summit Rio",
+  "summary": "Conferência que reúne profissionais de tecnologia e startups no Riocentro. O ingresso geral inclui palestras, masterclasses e encontros entre participantes.",
+  "organizer": "Web Summit",
+  "categories": [
+    "Tecnologia e inovação"
+  ],
+  "start": "2027-06-14",
+  "end": "2027-06-17",
+  "zone": "America/Sao_Paulo",
+  "country": "Brasil",
+  "region": "RJ",
+  "city": "Rio de Janeiro",
+  "venue": "Riocentro",
+  "site": "https://rio.websummit.com/pt-br/",
+  "register": "https://rio.websummit.com/pt-br/tickets/attendees/",
+  "sources": [
+    "https://rio.websummit.com/pt-br/",
+    "https://rio.websummit.com/pt-br/tickets/attendees/"
+  ],
+  "field_states": {}
+}
