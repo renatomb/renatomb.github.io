@@ -1,0 +1,34 @@
+{
+  "edition": "XXII",
+  "status": "Confirmado",
+  "mode": "Presencial",
+  "verified": "2026-12-07",
+  "admission": "Desconhecida",
+  "registration": "Desconhecida",
+  "tickets": [],
+  "calls": [
+    {
+      "name": "Artigos de pesquisa",
+      "deadline": "2026-12-15"
+    }
+  ],
+  "id": "sbsc-2027",
+  "name": "Simpósio Brasileiro de Sistemas Colaborativos",
+  "summary": "Encontro científico sobre sistemas que apoiam o trabalho em grupo. A trilha de pesquisa recebe estudos sobre métodos, ferramentas e práticas de colaboração.",
+  "organizer": "SBC, CIn/UFPE e UFPB",
+  "categories": [
+    "Engenharia de software",
+    "Sistemas colaborativos"
+  ],
+  "start": "2027-06-07",
+  "end": "2027-06-11",
+  "zone": "America/Recife",
+  "country": "Brasil",
+  "region": "PE",
+  "city": "Recife",
+  "site": "https://sbsc.sbc.org.br/2027/",
+  "sources": [
+    "https://pt.linkedin.com/posts/cesc-sbc_sbc-sbsc2027-minicursos-activity-7527074318288252929-bNPr"
+  ],
+  "field_states": {}
+}

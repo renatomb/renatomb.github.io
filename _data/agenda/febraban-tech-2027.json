@@ -1,0 +1,29 @@
+{
+  "edition": "2027",
+  "status": "Confirmado",
+  "mode": "Presencial",
+  "verified": "2026-12-07",
+  "admission": "Desconhecida",
+  "registration": "Desconhecida",
+  "tickets": [],
+  "calls": [],
+  "id": "febraban-tech-2027",
+  "name": "Febraban Tech",
+  "summary": "A edição de São Paulo reúne instituições financeiras e fornecedores de tecnologia. A exposição no Distrito Anhembi acompanha o congresso sobre tecnologia aplicada ao setor bancário.",
+  "organizer": "Febraban",
+  "categories": [
+    "Tecnologia financeira"
+  ],
+  "start": "2027-08-24",
+  "end": "2027-08-26",
+  "zone": "America/Sao_Paulo",
+  "country": "Brasil",
+  "region": "SP",
+  "city": "São Paulo",
+  "venue": "Distrito Anhembi",
+  "site": "https://portal.febraban.org.br/noticia/4518/pt-br/",
+  "sources": [
+    "https://portal.febraban.org.br/noticia/4518/pt-br/"
+  ],
+  "field_states": {}
+}

@@ -1,0 +1,14 @@
+<article id="{{ e.id }}" class="evento" data-start="{{ e.start }}" data-end="{{ e.end }}" data-zone="{{ e.zone }}" data-status="{{ e.status }}" data-country="{{ e.country | escape }}" data-region="{{ e.region | escape }}" data-city="{{ e.city | escape }}" data-mode="{{ e.mode }}" data-admission="{{ e.admission }}" data-categories="{{ e.categories | jsonify | escape }}" data-registration="{{ e.registration }}" data-close="{{ e.registration_close }}">
+<h3>{{ e.name | escape }}</h3>
+<p>{% if e.status == 'Adiado' %}Datas anteriormente anunciadas: {% endif %}<time datetime="{{ e.start }}">{{ e.start | date: '%d/%m/%Y' }}</time>{% if e.start_time %} às {{ e.start_time }}{% endif %} a <time datetime="{{ e.end }}">{{ e.end | date: '%d/%m/%Y' }}</time>{% if e.end_time %} às {{ e.end_time }}{% endif %} · {{ e.zone }}<br>
+{{ e.city | escape }}{% if e.region %}, {{ e.region | escape }}{% endif %} · {{ e.country | escape }} · {{ e.mode }} · {{ e.status }}</p>
+<p>{{ e.summary | escape }}</p>
+<p>{{ e.categories | join: ' · ' | escape }}</p>
+<p>Entrada: {{ e.admission | downcase }} · Inscrição na última verificação: {{ e.registration | downcase }}{% if e.registration_open %} · Abertura: {{ e.registration_open | date: '%d/%m/%Y' }}{% endif %}{% if e.registration_close %} · Prazo: {{ e.registration_close | date: '%d/%m/%Y' }}{% endif %} <strong class="alerta"></strong></p>
+{% if e.tickets.size > 0 %}<ul>{% for t in e.tickets %}<li>{{ t.name | escape }} · {{ t.currency }} {{ t.price }}{% if t.status %} · {{ t.status | escape }}{% endif %}{% if t.until %} · Até {{ t.until | date: '%d/%m/%Y' }}{% endif %}{% if t.from %} · A partir de {{ t.from | date: '%d/%m/%Y' }}{% endif %}</li>{% endfor %}</ul>{% endif %}
+{% for call in e.calls %}<p>Chamada de trabalhos · {{ call.name | escape }} · Prazo: <time class="cfp" datetime="{{ call.deadline }}">{{ call.deadline | date: '%d/%m/%Y' }}</time></p>{% endfor %}
+<p><a href="{{ e.site | escape }}">Site oficial de {{ e.name | escape }}</a>{% if e.register %} · <a href="{{ e.register | escape }}">Inscrição e ingressos</a>{% endif %}</p>
+<details><summary>Local, organização e fontes</summary><p>{{ e.edition | escape }} · {{ e.organizer | escape }}{% if e.language %} · {{ e.language | escape }}{% endif %}{% if e.venue %}<br>{{ e.venue | escape }}{% endif %}{% if e.field_states.venue == 'nao_divulgado' %}<br>Local ainda não divulgado na página oficial.{% endif %}{% if e.address %} · {{ e.address | escape }}{% endif %}</p>
+<ul>{% for url in e.sources %}<li><a href="{{ url | escape }}">{{ url | split: '//' | last | escape }}</a></li>{% endfor %}</ul>
+<p>Verificado em {{ e.verified | date: '%d/%m/%Y' }}.</p></details>
+</article>

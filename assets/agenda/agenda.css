@@ -1,0 +1,8 @@
+#filtros fieldset {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr)); gap:.8rem; padding:1rem; border:1px solid #737373}
+#filtros input[type=search], #filtros select, #filtros button {display:block; width:100%; min-height:2.75rem; padding:.4rem; font:inherit}
+#filtros label {min-width:0}
+.evento {padding:1rem 0; border-top:1px dashed #818181; overflow-wrap:anywhere}
+.evento summary {cursor:pointer}
+.evento:focus-within, #filtros :focus-visible {outline:2px solid #b5e853; outline-offset:2px}
+.vazio:has(~ article:not([hidden])) {display:none}
+.alerta {color:#b5e853}

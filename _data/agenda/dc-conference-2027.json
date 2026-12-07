@@ -1,0 +1,64 @@
+{
+  "edition": "2ª edição",
+  "status": "Confirmado",
+  "mode": "Presencial",
+  "verified": "2026-12-07",
+  "admission": "Parcialmente gratuita",
+  "registration": "Aberta",
+  "tickets": [
+    {
+      "name": "Visitação à feira",
+      "price": 0,
+      "currency": "BRL"
+    },
+    {
+      "name": "Acadêmico · lote 1",
+      "price": 99,
+      "currency": "BRL"
+    },
+    {
+      "name": "Empresas · lote 1",
+      "price": 299,
+      "currency": "BRL"
+    },
+    {
+      "name": "Empresas · lote 2",
+      "price": 599,
+      "currency": "BRL",
+      "status": "Venda futura"
+    },
+    {
+      "name": "Empresas · lote 3",
+      "price": 1190,
+      "currency": "BRL",
+      "status": "Venda futura"
+    }
+  ],
+  "calls": [],
+  "id": "dc-conference-2027",
+  "name": "DC Conference",
+  "summary": "O programa em Natal acompanha a infraestrutura que sustenta os data centers, da alimentação elétrica dos racks à refrigeração líquida de GPUs.",
+  "organizer": "Grupo FRG Mídias & Eventos",
+  "categories": [
+    "Infraestrutura",
+    "Redes"
+  ],
+  "start": "2027-05-19",
+  "end": "2027-05-20",
+  "start_time": "08:30",
+  "end_time": "17:00",
+  "zone": "America/Fortaleza",
+  "country": "Brasil",
+  "region": "RN",
+  "city": "Natal",
+  "site": "https://conferenciadatacenter.com.br/",
+  "register": "https://conferenciadatacenter.com.br/ingressos",
+  "sources": [
+    "https://conferenciadatacenter.com.br/",
+    "https://conferenciadatacenter.com.br/ingressos"
+  ],
+  "field_states": {
+    "address": "nao_divulgado",
+    "venue": "nao_divulgado"
+  }
+}

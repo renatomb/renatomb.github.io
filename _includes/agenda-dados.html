@@ -1,0 +1,5 @@
+{%- assign eventos = '' | split: '' -%}
+{%- for item in site.data.agenda -%}
+  {%- assign eventos = eventos | push: item[1] -%}
+{%- endfor -%}
+{%- assign eventos = eventos | sort: 'start' -%}
