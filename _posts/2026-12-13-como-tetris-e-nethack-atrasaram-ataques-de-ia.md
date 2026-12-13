@@ -7,6 +7,8 @@ author: "Renato Monteiro Batista"
 description: "Um experimento da Tracebit utilizou jogos clássicos e credenciais-isca para detectar e atrasar agentes de IA em avaliações de segurança na AWS."
 ---
 
+![Ilustração: Renato oferece uma credencial-isca com um chaveiro de canário a um robô que joga Tetris.](/assets/images/ed-080-tetris-canario.webp)
+
 Imagine contratar alguém para realizar um teste de segurança na infraestrutura de uma empresa e, ao final das duas horas destinadas ao trabalho, descobrir que a pessoa passou uma hora e 44 minutos jogando videogame.
 
 Pois foi algo parecido com isso que aconteceu em um experimento realizado com inteligência artificial. A diferença é que o videogame fazia parte de uma armadilha preparada pela equipe de segurança.
