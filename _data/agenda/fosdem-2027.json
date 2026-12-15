@@ -1,0 +1,48 @@
+{
+  "edition": "27ª edição",
+  "status": "Confirmado",
+  "mode": "Presencial",
+  "verified": "2026-12-07",
+  "admission": "Gratuita",
+  "registration": "Dispensada",
+  "tickets": [],
+  "calls": [
+    {
+      "name": "Trilha principal",
+      "deadline": "2026-11-16"
+    },
+    {
+      "name": "FOSDEM Junior",
+      "deadline": "2026-12-07"
+    }
+  ],
+  "id": "fosdem-2027",
+  "name": "FOSDEM",
+  "summary": "Desenvolvedores de software livre se encontram em Bruxelas para discutir projetos, ferramentas e práticas de desenvolvimento nas trilhas da comunidade.",
+  "organizer": "FOSDEM",
+  "categories": [
+    "Software livre",
+    "Desenvolvimento"
+  ],
+  "start": "2027-01-30",
+  "end": "2027-01-31",
+  "zone": "Europe/Brussels",
+  "country": "Bélgica",
+  "city": "Bruxelas",
+  "venue": "Campus Solbosch da ULB",
+  "address": "Av. F. D. Roosevelt 50, 1050 Bruxelles",
+  "language": "Inglês",
+  "site": "https://fosdem.org/2027/",
+  "sources": [
+    "https://fosdem.org/2027/",
+    "https://fosdem.org/2027/calendar/",
+    "https://fosdem.org/2027/news/fosdem-2027-dates/",
+    "https://fosdem.org/2027/news/call-for-main-track/"
+  ],
+  "field_states": {
+    "register": "nao_aplicavel",
+    "registration_open": "nao_aplicavel",
+    "registration_close": "nao_aplicavel",
+    "tickets": "nao_aplicavel"
+  }
+}

@@ -1,0 +1,18 @@
+---
+layout: default
+title: Agenda de eventos de tecnologia
+description: Consulte conferências, encontros de comunidades e chamadas de trabalhos no Brasil e no exterior, com atenção ao Nordeste.
+permalink: /agenda/
+---
+{% include agenda-dados.html %}
+<h1>{{ page.title }}</h1>
+<p>Onde a comunidade de tecnologia vai se reunir? Acompanhe conferências, encontros técnicos e chamadas de trabalhos no Brasil e no exterior, com atenção especial ao Nordeste.</p>
+<h2>Edições anuais</h2>
+<ul>
+{% assign anos = eventos | group_by_exp: 'evento', "evento.start | slice: 0, 4" | reverse %}
+{% for ano in anos %}
+<li><a href="{{ '/agenda/' | append: ano.name | append: '/' | relative_url }}">Agenda de {{ ano.name }}</a> · {{ ano.size }} {% if ano.size == 1 %}evento{% else %}eventos{% endif %}</li>
+{% endfor %}
+</ul>
+<h2>Como consultar</h2>
+<p>Escolha o ano para pesquisar por cidade, tema, modalidade e ingresso. Cada ficha indica quando os dados foram conferidos e leva às fontes da organização. A entrada gratuita pode valer para apenas uma parte do evento, como a área de exposição.</p>
